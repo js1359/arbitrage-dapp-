@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Arbitrage DApp - User Dashboard</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Arbitrage DApp - User Dashboard</h1>
+    <div id="wallet-connection">
+      <button id="connect-wallet-btn" class="btn">Connect Wallet</button>
+      <div id="wallet-address" class="hidden"></div>
+    </div>
+
+    <div id="deposit-info" class="hidden">
+      <h2>Deposit USDT to this Solana address:</h2>
+      <code id="deposit-address"></code>
+    </div>
+
+    <div id="user-stats" class="hidden">
+      <p><strong>Deposit Amount:</strong> <span id="deposit-amount">0</span> USDT</p>
+      <p><strong>Profit Earned:</strong> <span id="profit-earned">0</span> USDT</p>
+      <p><strong>Days Until Capital Unlock:</strong> <span id="lock-days">30</span></p>
+      <button id="withdraw-profit-btn" class="btn" disabled>Withdraw Profit</button>
+    </div>
+
+    <div id="message" class="hidden"></div>
+  </div>
+<script src="app.js"></script>
+</body>
+</html>

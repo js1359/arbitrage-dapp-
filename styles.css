@@ -1,0 +1,9 @@
+body { background-color: #0a142f; color: #a2c7ff; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 1rem; }
+.container { background: #1b2a59; border-radius: 12px; padding: 2rem; max-width: 400px; width: 100%; box-shadow: 0 0 12px #3356ff88; animation: fadeIn 1s ease forwards; }
+code { background: #223366; display: block; padding: 0.5rem; border-radius: 8px; word-break: break-word; text-align: center; user-select: all; margin: 1rem 0 2rem 0; }
+.btn { background-color: #3356ff; border: none; padding: 0.8rem 1.2rem; border-radius: 8px; color: white; font-weight: 600; cursor: pointer; width: 100%; font-size: 1rem; transition: background-color 0.3s ease; }
+.btn:hover:not(:disabled) { background-color: #557eff; }
+.btn:disabled { background-color: #555a8a; cursor: not-allowed; }
+.hidden { display: none; }
+#message { margin-top: 1rem; padding: 0.5rem; background-color: #2a3a73; border-radius: 8px; text-align: center; animation: fadeIn 0.5s ease forwards; }
+@keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
